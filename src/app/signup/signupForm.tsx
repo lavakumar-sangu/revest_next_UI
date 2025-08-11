@@ -34,6 +34,8 @@ export default function DynamicForm() {
                                 if (field.fieldType === "TEXT") {
                                     return (
                                         <TextField
+                                            label={field.name}
+
                                             {...controllerField}
                                             placeholder={`Enter ${field.name}`}
                                             fullWidth
